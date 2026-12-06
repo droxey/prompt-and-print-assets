@@ -1,2 +1,1 @@
-# prompt-and-print-assets
-Print files for the Prompt &amp; Print shop on BotBagger.
+Print files for the Prompt & Print shop on BotBagger.
